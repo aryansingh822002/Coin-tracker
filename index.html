@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Market Data</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <!-- Search and Sort Section -->
+  <div class="container nav">
+    <input type="text" id="search_bar" placeholder="Search By Name or Symbol">
+    <div class="btn">
+      <button onclick="MarketCap()">Sort By Mkt Cap</button>
+      <button onclick="Percentage()">Sort by percentage</button>
+    </div>
+  </div>
+
+  <!-- Table Section -->
+  <div class="container2 table">
+    <table class="table-main">
+      <tbody class="table_body">
+        <!-- Rows will be dynamically injected here by JS -->
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
